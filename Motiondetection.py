@@ -1,3 +1,8 @@
+#Hernandez, Dan Efraim V.
+#BSCPE 1-4 
+#Activity 1
+#YouTube Link https://www.youtube.com/watch?v=QPjPyUJeYYE&t=980s
+
 import threading
 import winsound
 
